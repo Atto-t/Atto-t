@@ -2,6 +2,9 @@
 
 Building AI/LLM tools, backend systems, and automated security auditing pipelines.
 
+### Featured Project
+- **[authz-audit](https://github.com/Atto-t/authz-audit)** — Static AST + two-stage LLM SAST tool for detecting missing authorization (BFLA / IDOR / CWE-862) in Python Web APIs.
+
 ### Security Disclosures
 
 | Project | Issue | Status | Link |
